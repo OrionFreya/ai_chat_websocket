@@ -10,7 +10,7 @@
 | **Fabric 客户端模组** | 游戏侧，把聊天转发给 AI 服务、并接收回复发进聊天栏 | `Minecraft-mod-README.md` |
 | **Cyrene 插件（mc-chat）** | AI 侧，起 WebSocket 服务对接模组，把消息接进 Cyrene 对话系统 | `Cryene-plugins-README.md` |
 
-> 目前只有 Fabric 端 1.21.1 / 26.1.2。服务器**不需要**装任何东西，模组只装在你自己机器上。
+服务器**不需要**装任何东西，模组只装在你自己机器上。
 
 数据流：
 
